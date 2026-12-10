@@ -1,0 +1,7 @@
+build/
+work/
+video/
+preview/
+eo-data/
+__pycache__/
+*.rgb
