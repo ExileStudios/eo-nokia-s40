@@ -1,0 +1,58 @@
+# The showcase run on the main phone (240x320). Compiled by tools/keyscript.py; 20 frames = 1 second.
+# Offline: title, the start room, out into the town, back in through the house door. Then online against a local
+# server, where a second emulated phone (scripts/townie.keys) plays "townie".
+caption The title screen, drawn from EO's own menu art
+wait 28
+shot title
+tap FIRE
+caption Offline: the start room (map 192), walking on the keypad
+wait 20
+walk NUM6 2
+walk NUM2 1
+shot room
+caption 5 points at someone and shows their name, as the mouse does in EO
+tap NUM5
+wait 20
+shot look
+walk NUM6 4
+caption The town (map 190): its NPCs wander as the server moves them
+wait 6
+walk NUM2 2
+walk NUM6 3
+shot town
+tap NUM5
+wait 24
+walk NUM8 2
+walk NUM4 3
+caption The house door opens, and leads back in
+walk NUM4 3
+shot door
+wait 16
+# online
+caption Menu > Play online: a local EO Verity server over a TCP socket
+tap SOFT1
+tap DOWN
+tap FIRE
+wait 40
+shot online
+caption Online: "townie" is a second emulated phone on the same server
+walk NUM2 1
+wait 24
+tap NUM5
+wait 10
+tap NUM5
+wait 10
+caption Chat typed on the keypad, multi-tap, shown in EO's speech balloon
+tap SOFT2
+type hi from my phone!
+shot typing
+tap SOFT1
+wait 8
+shot chat
+wait 52
+caption Out to the town, online: the server moves the NPCs
+walk NUM2 1
+walk NUM6 6
+wait 60
+shot online_town
+end

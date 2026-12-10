@@ -1,0 +1,20 @@
+# The second emulated phone ("townie") in the online part of the showcase. It runs at the same time as
+# scripts/demo.keys; its frame numbers are lined up with that script's (the main phone is in the game at about 405,
+# types from 499 and sends at 722). Its own typing happens off camera. Nothing of this phone is recorded.
+wait 10
+tap DOWN
+tap FIRE
+at 60
+tap SOFT2
+type hi pocket!
+at 455
+tap SOFT1
+walk NUM8 1
+at 480
+tap SOFT2
+type nice! race you out
+at 760
+tap SOFT1
+walk NUM6 6
+wait 160
+end
